@@ -464,4 +464,10 @@
 
     <!-- If true, the display will be shifted around in ambient mode. -->
     <bool name="config_enableBurnInProtection">true</bool>
+    <!-- Pocket Lock
+         The ultrasound proximity sensor is driven through the audio HAL, which
+         holds a wakelock every time the framework enables it. Constant polling
+         also makes the MIUS HAL return errors from poll(). -->
+    <bool name="config_pocketModeSupported">false</bool>
+
 </resources>
